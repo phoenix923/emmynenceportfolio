@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import heroPortrait from './assets/display-picture.jpeg'
 import studioPortrait from './assets/studio-portrait.jpg'
+import eLogo from './assets/e-logo-3d.png'
 import './App.css'
 
 const navigation = ['Start', 'Portfolio']
@@ -44,49 +45,49 @@ const portfolioItems = [
     category: 'Unified Workspace',
     href: 'https://callowaycredit.com/',
     thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://callowaycredit.com/',
-    accent: 'linear-gradient(135deg, #ffcf70, #ff7b72 58%, #f2558f)',
+    accent: '#f2558f',
   },
   {
     name: 'Cleartrac Solutions',
     category: 'Credit Optimization',
     href: 'https://cleartracsolutions.com/',
     thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://cleartracsolutions.com/',
-    accent: 'linear-gradient(135deg, #7be7da, #25bfc0 55%, #2485d8)',
+    accent: '#25bfc0',
   },
   {
     name: 'Credition',
     category: 'Fintech',
     href: 'https://credition.us/',
     thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://credition.us/',
-    accent: 'linear-gradient(135deg, #b6e36b, #53c878 55%, #1c9d9a)',
+    accent: '#53c878',
   },
   {
     name: 'Cradexa',
     category: 'Corporate',
     href: 'https://www.cradexa.com/',
     thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://www.cradexa.com/',
-    accent: 'linear-gradient(135deg, #b9a7ff, #7974e8 55%, #4358bf)',
+    accent: '#7974e8',
   },
   {
     name: 'Powerhouse Logistics',
     category: 'Equipment & Machinery Transport',
     href: 'https://powerhouselogistics.info/',
     thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://powerhouselogistics.info/',
-    accent: 'linear-gradient(135deg, #ff9e76, #f05e68 55%, #bd3e8f)',
+    accent: '#f05e68',
   },
   {
     name: 'Daniel Institute',
     category: 'Education & Community',
     href: 'https://client-website-emmynence.my.canva.site/daniel-institute',
     thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://client-website-emmynence.my.canva.site/daniel-institute',
-    accent: 'linear-gradient(135deg, #8ed8ff, #5c96ed 55%, #6559c8)',
+    accent: '#5c96ed',
   },
   {
     name: 'Figma Design for NGO Company',
     category: 'Website Design Assessment',
     href: 'https://www.figma.com/design/ajmzP9gWmLECaqTPmdghxp/website-design-assessment?node-id=1203-6&t=MeQj1a2qoPH71yvy-0',
     thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://www.figma.com/design/ajmzP9gWmLECaqTPmdghxp/website-design-assessment',
-    accent: 'linear-gradient(135deg, #ffc6e5, #b89af8 55%, #6e88eb)',
+    accent: '#b89af8',
   },
 ]
 
@@ -118,7 +119,7 @@ const reveal = {
 function LogoMark() {
   return (
     <div className="brand-lockup">
-      <div className="logo-badge">E</div>
+      <img className="logo-badge" src={eLogo} alt="Emmynence Global Design logo" />
       <div className="brand-copy">
         <div className="wordmark">EMMYNENCE</div>
         <div className="wordmark submark">Global Design</div>
@@ -167,8 +168,6 @@ function PortfolioCard({ item }: { item: (typeof portfolioItems)[number] }) {
           loading="lazy"
           decoding="async"
         />
-        <div className="portfolio-tint" style={{ background: item.accent }} />
-        <div className="portfolio-visual-grid" />
       </div>
       <div className="portfolio-meta">
         <div>
@@ -264,7 +263,7 @@ function App() {
                 fetchPriority="high"
               />
               <div className="portrait-note">
-                <span className="portrait-note-mark" aria-hidden="true">E</span>
+                <img className="portrait-note-mark" src={eLogo} alt="" aria-hidden="true" />
                 <span>
                   <strong>Olatunji Emmanuel</strong>
                   <small>Designer, developer &amp; your collaborator</small>
@@ -337,7 +336,6 @@ function App() {
 
         <section className="studio-section" aria-labelledby="studio-title">
           <div className="portrait-panel">
-            <div className="portrait-glow" />
             <img
               src={studioPortrait}
               alt="Olatunji Emmanuel outdoors in a suit"
