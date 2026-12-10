@@ -74,6 +74,20 @@ const portfolioItems = [
     thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://powerhouselogistics.info/',
     accent: 'linear-gradient(135deg, #ff9e76, #f05e68 55%, #bd3e8f)',
   },
+  {
+    name: 'Daniel Institute',
+    category: 'Education & Community',
+    href: 'https://client-website-emmynence.my.canva.site/daniel-institute',
+    thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://client-website-emmynence.my.canva.site/daniel-institute',
+    accent: 'linear-gradient(135deg, #8ed8ff, #5c96ed 55%, #6559c8)',
+  },
+  {
+    name: 'Figma Design for NGO Company',
+    category: 'Website Design Assessment',
+    href: 'https://www.figma.com/design/ajmzP9gWmLECaqTPmdghxp/website-design-assessment?node-id=1203-6&t=MeQj1a2qoPH71yvy-0',
+    thumbnail: 'https://image.thum.io/get/width/1200/crop/700/noanimate/https://www.figma.com/design/ajmzP9gWmLECaqTPmdghxp/website-design-assessment',
+    accent: 'linear-gradient(135deg, #ffc6e5, #b89af8 55%, #6e88eb)',
+  },
 ]
 
 const funnelSystems = ['GHL Funnel System I', 'GHL Funnel System II', 'GHL Funnel System III']
